@@ -11,7 +11,7 @@ A vibe-coded Discord bot for buying and selling NFTs on Magic Eden with Wallet C
 **How to Enter:**
 - ✅ Solo or team entries accepted
 - ✅ Follow [@bytez3_](https://twitter.com/bytez3_) on X/Twitter
-- ✅ Contact @bytes3_team on X to submit
+- ✅ Contact @bytez3_ on X to submit
 - ⏰ Deadline: **November 30th, 2025 @ 11:59 PM UTC**
 
 Check out `HACKATHON_GUIDE.md` and `COMPETITION_INFO.md` for full details!
