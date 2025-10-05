@@ -17,8 +17,8 @@ This is your chance to:
 
 ### 📋 Competition Rules
 - ✅ **Solo or Team entries accepted**
-- ✅ **Must follow [@bytes3_team](https://twitter.com/bytes3_team) on X/Twitter**
-- ✅ **Must contact @bytes3_team on X to submit**
+- ✅ **Must follow [@bytez3_](https://twitter.com/bytez3_) on X/Twitter**
+- ✅ **Must contact @bytez3_ on X to submit**
 - ⏰ **Deadline: November 30th, 2025 @ 11:59 PM UTC**
 
 **So bring your A-game, ship something amazing, and this could be your entry into the Bytes3 family PLUS $300 in your pocket!**
@@ -567,8 +567,8 @@ Before submitting (remember, the winner joins Bytes3!):
 - [ ] Passion for the project evident
 
 ### Submission Requirements (IMPORTANT!)
-- [ ] **Following @bytes3_team on X/Twitter** ⚠️
-- [ ] **Contacted @bytes3_team with submission** ⚠️
+- [ ] **Following @bytez3_ on X/Twitter** ⚠️
+- [ ] **Contacted @bytez3_ with submission** ⚠️
 - [ ] Submitted before **November 30th, 2025 11:59 PM UTC** ⚠️
 - [ ] GitHub repo is public or access granted
 - [ ] Demo video uploaded and accessible
@@ -639,7 +639,7 @@ As a Junior/Trainee Developer, you'll:
 
 If you have questions during the hackathon:
 - Check the documentation first (shows you're resourceful)
-- Contact [@bytes3_team on X/Twitter](https://twitter.com/bytes3_team)
+- Contact [@bytez3_ on X/Twitter](https://twitter.com/bytes3_team)
 - Document any blockers (shows you're communicative)
 
 Remember: How you approach problems during the hackathon shows how you'll work at Bytes3!
@@ -653,8 +653,8 @@ Remember: How you approach problems during the hackathon shows how you'll work a
 1. ✅ Complete your project
 2. ✅ Push to GitHub (make repo public)
 3. ✅ Upload demo video (YouTube, Loom, etc.)
-4. ✅ **Follow [@bytes3_team](https://twitter.com/bytes3_team)** on X/Twitter
-5. ✅ **Contact @bytes3_team on X** with:
+4. ✅ **Follow [@bytez3_](https://twitter.com/bytez3_)** on X/Twitter
+5. ✅ **Contact @bytez3_ on X** with:
    - GitHub repository link
    - Demo video link
    - Brief description of your project
@@ -662,7 +662,7 @@ Remember: How you approach problems during the hackathon shows how you'll work a
    - Your Solana wallet address (for USDC prize)
 6. ✅ Submit before **November 30th, 2025 @ 11:59 PM UTC**
 
-**No submission = No entry. Don't forget to contact @bytes3_team!**
+**No submission = No entry. Don't forget to contact @bytez3_!**
 
 ---
 

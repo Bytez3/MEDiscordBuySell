@@ -10,7 +10,7 @@
 We're launching a Solana NFT Discord Bot Hackathon! 🤖⚡
 
 🏆 GRAND PRIZE:
-💼 Junior Dev Position at @bytes3_team
+💼 Junior Dev Position at @bytez3_
 💰 $300 USDC
 
 Build the next generation of NFT trading tools using:
@@ -36,7 +36,7 @@ This is your shot at a web3 career! 🚀
 
 Here's your chance! 👇
 
-@bytes3_team is hosting a Discord Bot Hackathon where the WINNER gets:
+@bytez3_ is hosting a Discord Bot Hackathon where the WINNER gets:
 
 1️⃣ Junior/Trainee Dev Position at Bytes3 💼
 2️⃣ $300 USDC 💰
@@ -66,7 +66,7 @@ Turn your hackathon project into your dream job! 🌟
 ⚡ Calling all Solana developers! ⚡
 
 Build a Magic Eden Discord Bot & win:
-🏆 Job at @bytes3_team + $300 USDC
+🏆 Job at @bytez3_ + $300 USDC
 
 TECH STACK:
 • TypeScript
@@ -138,7 +138,7 @@ ANYONE CAN WIN
 **Slide 5: How to Enter**
 ```
 3 SIMPLE STEPS
-1. Follow @bytes3_team
+1. Follow @bytez3_
 2. Build something amazing
 3. Submit by Nov 30th
 
@@ -166,7 +166,7 @@ ANYONE CAN WIN
 
 [25-28s] "Deadline: November 30th"
 
-[28-30s] "Link in bio! Follow @bytes3_team"
+[28-30s] "Link in bio! Follow @bytez3_"
 
 #Solana #Hackathon #Web3Jobs #Coding
 ```
@@ -181,7 +181,7 @@ ANYONE CAN WIN
 We're hosting a hackathon where the winner doesn't just get a prize—they get a JOB! 💼
 
 🏆 GRAND PRIZE:
-• Junior/Trainee Developer Position at @bytes3_team
+• Junior/Trainee Developer Position at @bytez3_
 • $300 USDC Cash Prize
 
 🎯 THE CHALLENGE:
@@ -222,7 +222,7 @@ In 2 hours we're announcing a hackathon that could change your life.
 
 Prize? Let's just say it's not just cash... 👀
 
-Follow @bytes3_team and turn on notifications 🔔
+Follow @bytez3_ and turn on notifications 🔔
 
 #Solana #Web3
 ```
@@ -308,7 +308,7 @@ If you can code TypeScript and love Solana, you can win!
 ```
 HOW TO ENTER: 📝
 
-1. Follow @bytes3_team (required!)
+1. Follow @bytez3_ (required!)
 2. Fork the GitHub repo: [link]
 3. Build your features
 4. Submit before Nov 30th
@@ -369,8 +369,8 @@ Build an innovative Discord bot for NFT trading on Magic Eden using our provided
 
 **👥 ENTRY RULES:**
 ✅ Solo or team entries
-✅ Must follow [@bytes3_team](https://twitter.com/bytes3_team) on X
-✅ Must contact @bytes3_team to submit
+✅ Must follow [@bytez3_](https://twitter.com/bytes3_team) on X
+✅ Must contact @bytez3_ to submit
 ⏰ Deadline: **November 30th, 2025 @ 11:59 PM UTC**
 
 **🔗 GET STARTED:**
@@ -432,10 +432,10 @@ WHO CAN JOIN:
 DEADLINE: November 30th, 2025
 
 HOW TO ENTER:
-1. Follow @bytes3_team on X/Twitter
+1. Follow @bytez3_ on X/Twitter
 2. Get the boilerplate: [GitHub Link]
 3. Build your features
-4. Submit to @bytes3_team before deadline
+4. Submit to @bytez3_ before deadline
 
 RESOURCES PROVIDED:
 • Complete boilerplate code
@@ -449,7 +449,7 @@ This is your shot at breaking into web3 development professionally!
 [CTA Button: View Hackathon Details]
 [CTA Button: Get the Boilerplate]
 
-Questions? Reply to this email or contact @bytes3_team on X.
+Questions? Reply to this email or contact @bytez3_ on X.
 
 Good luck, and we can't wait to see what you build!
 
@@ -477,7 +477,7 @@ P.S. This isn't just a competition—it's a job interview. Show us what you've g
   ```
 - Tech stack icons: TypeScript, Solana, Discord, Magic Eden
 - Deadline banner: "Deadline: November 30th"
-- CTA: "@bytes3_team | Follow to Enter"
+- CTA: "@bytez3_ | Follow to Enter"
 
 **Color Scheme:**
 - Primary: Solana Purple (#14F195, #9945FF)
@@ -499,7 +499,7 @@ Something big is coming... 👀
 
 Hint: It involves Solana, Discord bots, and your next job.
 
-Follow @bytes3_team and turn on notifications 🔔
+Follow @bytez3_ and turn on notifications 🔔
 
 #Solana #Web3
 ```
@@ -512,7 +512,7 @@ Follow @bytes3_team and turn on notifications 🔔
 
 Set your alarms! ⏰
 
-@bytes3_team
+@bytez3_
 ```
 
 ### During Hackathon
@@ -555,7 +555,7 @@ One week until the Bytes3 Hackathon deadline!
 
 ✅ Code working?
 ✅ Demo ready?
-✅ Following @bytes3_team?
+✅ Following @bytez3_?
 
 Your future at Bytes3 starts NOW! 💪
 

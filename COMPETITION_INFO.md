@@ -12,8 +12,8 @@ This is your opportunity to launch your career in web3 development with a profes
 
 ### Entry Requirements
 - ✅ **Solo OR Team** - Work individually or collaborate with others
-- ✅ **Follow [@bytes3_team](https://twitter.com/bytes3_team) on X/Twitter** (REQUIRED)
-- ✅ **Contact @bytes3_team on X** with your entry (REQUIRED)
+- ✅ **Follow [@bytez3_](https://twitter.com/bytez3_) on X/Twitter** (REQUIRED)
+- ✅ **Contact @bytez3_ on X** with your entry (REQUIRED)
 - ✅ **Submit by November 30th, 2025** - No late submissions accepted
 
 ### What You're Building
@@ -108,8 +108,8 @@ Extend this Magic Eden Discord bot boilerplate with innovative features that dem
 - [ ] No hardcoded secrets or API keys
 - [ ] README updated with team member attributions (if applicable)
 - [ ] Demo video uploaded
-- [ ] **Following @bytes3_team on X/Twitter** ✅
-- [ ] **Contacted @bytes3_team on X with submission** ✅
+- [ ] **Following @bytez3_ on X/Twitter** ✅
+- [ ] **Contacted @bytez3_ on X with submission** ✅
 - [ ] Submitted before November 30th, 2025 11:59 PM UTC ✅
 
 ## ⏰ Timeline
@@ -146,8 +146,8 @@ Extend this Magic Eden Discord bot boilerplate with innovative features that dem
 ### How to Submit
 1. ✅ Complete your project
 2. ✅ Prepare all submission materials (see requirements below)
-3. ✅ Follow [@bytes3_team](https://twitter.com/bytes3_team) on X/Twitter
-4. ✅ Send a DM or mention @bytes3_team on X with:
+3. ✅ Follow [@bytez3_](https://twitter.com/bytez3_) on X/Twitter
+4. ✅ Send a DM or mention @bytez3_ on X with:
    - Your GitHub repository link
    - Demo video link
    - Brief description of your project
@@ -232,15 +232,15 @@ As a Junior/Trainee Developer, you'll:
 
 ### Can I work in a team?
 **YES!** You can participate solo or as a team. If working as a team:
-- All team members must follow @bytes3_team on X
+- All team members must follow @bytez3_ on X
 - Clearly attribute contributions in your README
 - Note: The position and prize go to the winning entry (team decides how to split)
 
 ### Do I need to follow the X/Twitter account?
-**YES!** This is REQUIRED. Follow [@bytes3_team](https://twitter.com/bytes3_team) before submitting.
+**YES!** This is REQUIRED. Follow [@bytez3_](https://twitter.com/bytez3_) before submitting.
 
 ### How do I submit my entry?
-Contact @bytes3_team on X/Twitter with your GitHub repo link and demo video. Make sure you're following the account first!
+Contact @bytez3_ on X/Twitter with your GitHub repo link and demo video. Make sure you're following the account first!
 
 ### What's the exact deadline?
 **November 30th, 2025 at 11:59 PM UTC.** No exceptions!
@@ -346,8 +346,8 @@ This hackathon is your opportunity to:
 
 ---
 
-**Questions?** Contact: [@bytes3_team on X/Twitter](https://twitter.com/bytes3_team)  
-**Submission**: DM or mention @bytes3_team on X with your entry  
+**Questions?** Contact: [@bytez3_ on X/Twitter](https://twitter.com/bytes3_team)  
+**Submission**: DM or mention @bytez3_ on X with your entry  
 **Deadline**: November 30th, 2025 @ 11:59 PM UTC  
 
 ---
@@ -355,7 +355,7 @@ This hackathon is your opportunity to:
 ## 🎯 Quick Submission Steps
 
 1. ✅ Build your amazing project
-2. ✅ Follow [@bytes3_team](https://twitter.com/bytes3_team)
+2. ✅ Follow [@bytez3_](https://twitter.com/bytez3_)
 3. ✅ Prepare your GitHub repo + demo video
-4. ✅ Contact @bytes3_team on X before November 30th
+4. ✅ Contact @bytez3_ on X before November 30th
 5. ✅ Win $300 USDC + Junior Dev position! 🏆

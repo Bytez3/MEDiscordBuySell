@@ -1,7 +1,7 @@
 # ⚡ Quick Start - 5 Minutes to Running Bot
 
 > **🏆 Hackathon Prize**: Win a Junior Dev position at Bytes3 + $300 USDC!  
-> Deadline: **November 30th, 2025** | Follow & contact [@bytes3_team](https://twitter.com/bytes3_team) to submit
+> Deadline: **November 30th, 2025** | Follow & contact [@bytez3_](https://twitter.com/bytez3_) to submit
 
 ## 🎯 Prerequisites
 - Node.js 18+

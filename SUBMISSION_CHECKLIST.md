@@ -109,7 +109,7 @@
 
 ### Step 5: REQUIRED - X/Twitter ✅
 
-- [ ] **Following [@bytes3_team](https://twitter.com/bytes3_team)** ⚠️ MANDATORY
+- [ ] **Following [@bytez3_](https://twitter.com/bytez3_)** ⚠️ MANDATORY
   - Go to https://twitter.com/bytes3_team
   - Click "Follow"
   - Verify you're following
@@ -124,13 +124,13 @@
   - [ ] Your Solana wallet address (for USDC prize)
   - [ ] Contact email (optional)
 
-- [ ] **Contact @bytes3_team on X/Twitter** ⚠️ MANDATORY
+- [ ] **Contact @bytez3_ on X/Twitter** ⚠️ MANDATORY
   - Send a DM with your submission info
-  - OR mention @bytes3_team in a tweet with your info
+  - OR mention @bytez3_ in a tweet with your info
   - Include hashtag #Bytes3Hackathon (optional)
 
 - [ ] **Verify submission received**
-  - Wait for confirmation from @bytes3_team
+  - Wait for confirmation from @bytez3_
   - If no response in 24hrs, follow up
 
 ---
@@ -193,7 +193,7 @@
    - Is audio/video quality good?
 
 4. **Double-Check X/Twitter**
-   - Still following @bytes3_team?
+   - Still following @bytez3_?
    - Have your submission ready to send?
 
 ### Submission Day ✅
@@ -201,7 +201,7 @@
 ```
 Template for X/Twitter submission:
 
-Hi @bytes3_team! 👋
+Hi @bytez3_! 👋
 
 Submitting my entry for the Bytes3 Hackathon:
 
@@ -218,7 +218,7 @@ Submitting my entry for the Bytes3 Hackathon:
 
 ### After Submission ✅
 
-- [ ] Received confirmation from @bytes3_team
+- [ ] Received confirmation from @bytez3_
 - [ ] Added project to your portfolio
 - [ ] Shared on your social media
 - [ ] Prepared for potential follow-up questions
@@ -236,8 +236,8 @@ Submitting my entry for the Bytes3 Hackathon:
 - ✅ Submit early (don't wait until last minute!)
 
 ### Common Mistakes to Avoid:
-- ❌ Forgetting to follow @bytes3_team
-- ❌ Not contacting @bytes3_team (auto-disqualification!)
+- ❌ Forgetting to follow @bytez3_
+- ❌ Not contacting @bytez3_ (auto-disqualification!)
 - ❌ Submitting after deadline
 - ❌ Private repo without granting access
 - ❌ Demo video link doesn't work
@@ -271,7 +271,7 @@ npm run dev
 5. **Winner Announcement** - On X/Twitter
 
 ### Winner Gets:
-- 🎉 Announcement on @bytes3_team
+- 🎉 Announcement on @bytez3_
 - 💰 $300 USDC sent to wallet
 - 💼 Junior/Trainee Dev position offer
 - 🌟 Portfolio/career boost
@@ -289,8 +289,8 @@ npm run dev
 
 **Three things that WILL disqualify you:**
 
-1. ❌ Not following @bytes3_team on X
-2. ❌ Not contacting @bytes3_team with submission
+1. ❌ Not following @bytez3_ on X
+2. ❌ Not contacting @bytez3_ with submission
 3. ❌ Submitting after November 30th, 2025 11:59 PM UTC
 
 **Don't let a simple oversight cost you the opportunity!**
@@ -303,7 +303,7 @@ npm run dev
 - Check all documentation first
 - Review HACKATHON_GUIDE.md
 - Review COMPETITION_INFO.md
-- Contact @bytes3_team on X
+- Contact @bytez3_ on X
 
 **After submitting:**
 - Be patient for confirmation
@@ -318,7 +318,7 @@ You've built something amazing. Now make sure you submit it correctly!
 
 **Steps to SUCCESS:**
 1. ✅ Complete this checklist
-2. ✅ Follow @bytes3_team
+2. ✅ Follow @bytez3_
 3. ✅ Submit before deadline
 4. ✅ Win the position + $300 USDC!
 
@@ -330,6 +330,6 @@ You've built something amazing. Now make sure you submit it correctly!
 
 ---
 
-**Submission Contact**: [@bytes3_team on X/Twitter](https://twitter.com/bytes3_team)  
+**Submission Contact**: [@bytez3_ on X/Twitter](https://twitter.com/bytes3_team)  
 **Deadline**: November 30th, 2025 @ 11:59 PM UTC  
 **Prize**: Junior Dev Position + $300 USDC
