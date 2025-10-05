@@ -1,5 +1,6 @@
 # ✅ Hackathon Submission Checklist
 
+
 ## 🏆 Prize Reminder
 - **Junior/Trainee Developer Position at Bytes3** 💼
 - **$300 USDC** 💰
